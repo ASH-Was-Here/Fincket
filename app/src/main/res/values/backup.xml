@@ -1,0 +1,12 @@
+<resources>
+<string name="backup_title">Backup &amp; Restore</string>
+<string name="backup_info">Encrypted local backup. Maximum payload 32 MB; receipt images up to 20 MB. Keep your password safe.</string>
+<string name="backup_export">Export backup</string>
+<string name="backup_restore">Restore backup</string>
+<string name="backup_replace">Restore replaces current financial data and settings. Export a current backup first. Continue?</string>
+<string name="backup_password">Password (at least 8 characters)</string>
+<string name="backup_working">Working…</string>
+<string name="backup_done">Operation completed</string>
+<string name="backup_error">Operation failed or settings could not be fully restored. Check your file and password.</string>
+<string name="backup_min">Backup requires Android 8 or newer.</string>
+</resources>

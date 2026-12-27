@@ -1,0 +1,9 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/navReceipt" android:icon="@drawable/ic_scan_receipt" android:title="@string/receipt_title" />
+    <item android:id="@+id/navDebts" android:icon="@drawable/ic_loan_card" android:title="@string/debt_title" />
+    <item android:id="@+id/navGoals" android:icon="@drawable/ic_goal_target" android:title="@string/goal_title" />
+    <item android:id="@+id/navCategories" android:icon="@drawable/ic_category_grid" android:title="@string/phase3_35" />
+    <item android:id="@+id/navReminders" android:icon="@drawable/ic_notify_bell" android:title="@string/smart_settings" />
+    <item android:id="@+id/navBackup" android:icon="@drawable/ic_backup_local" android:title="@string/backup_title" />
+    <item android:id="@+id/navReport" android:icon="@drawable/ic_report_issue" android:title="@string/report_title" />
+</menu>

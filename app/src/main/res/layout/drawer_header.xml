@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/glass_header"
+    android:orientation="vertical" android:padding="24dp">
+    <ImageView android:layout_width="54dp" android:layout_height="54dp"
+        android:importantForAccessibility="no" android:src="@mipmap/ic_launcher_round" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:textAlignment="viewStart" android:text="@string/app_name"
+        android:textColor="@android:color/white" android:textStyle="bold" android:textSize="23sp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/brand_tagline" android:textDirection="ltr" android:textAlignment="viewStart"
+        android:textColor="@color/on_primary_muted" android:textSize="14sp" />
+    <com.google.android.material.button.MaterialButton style="@style/FincketHeaderButton" android:id="@+id/openPreferences" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:minHeight="48dp" android:text="@string/preferences" android:textAllCaps="false"/>
+</LinearLayout>

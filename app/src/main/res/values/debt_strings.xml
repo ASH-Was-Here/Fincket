@@ -1,0 +1,35 @@
+<resources>
+<string name="debt_title">Debts and loans</string>
+<string name="debt_back">Back</string>
+<string name="debt_add">Add debt or loan</string>
+<string name="debt_payable">Debt</string>
+<string name="debt_receivable">Receivable</string>
+<string name="debt_loan">Loan</string>
+<string name="debt_amounts">Total: %1$s\nPaid: %2$s\nRemaining: %3$s</string>
+<string name="debt_settled">Settled</string>
+<string name="debt_overdue">Overdue</string>
+<string name="debt_active">Active</string>
+<string name="debt_installment_info">Installment: %1$s · Count: %2$d</string>
+<string name="debt_rate_info">Annual rate: %1$.2f%% (informational)</string>
+<string name="debt_percent">%1$d%% settled</string>
+<string name="debt_pay">Record payment / receipt</string>
+<string name="debt_history">Payment history</string>
+<string name="debt_edit">Edit</string>
+<string name="debt_delete">Delete</string>
+<string name="debt_delete_confirm">Delete this debt and all its payments?</string>
+<string name="debt_summary">Outstanding debts: %1$s\nOutstanding receivables: %2$s</string>
+<string name="debt_empty">No debts or loans yet</string>
+<string name="debt_date">Date (YYYY-MM-DD, Gregorian)</string>
+<string name="debt_pick_date">Choose date</string>
+<string name="debt_name">Title</string>
+<string name="debt_party">Person or institution</string>
+<string name="debt_total">Total agreed repayment amount</string>
+<string name="debt_installment">Installment amount (optional)</string>
+<string name="debt_count">Number of installments (optional)</string>
+<string name="debt_rate">Annual interest rate, percent (optional)</string>
+<string name="debt_note">Notes</string>
+<string name="debt_payment_amount">Payment amount</string>
+<string name="debt_payment_delete">Delete this payment and restore the outstanding balance?</string>
+<string name="debt_empty_payments">No payments yet</string>
+<string name="debt_invalid">Invalid values or operation failed. Check the amount, date and existing payments.</string>
+</resources>

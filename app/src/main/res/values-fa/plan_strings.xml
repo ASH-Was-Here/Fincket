@@ -1,0 +1,10 @@
+<resources>
+<string name="plan_compare">مقایسه هر دو روش</string>
+<string name="plan_difference">اختلاف سود: %1$s · اختلاف ماه: %2$d</string>
+<string name="plan_recommend">پیشنهاد بر اساس هزینه و مدت شبیه‌سازی: %1$s</string>
+<string name="plan_tie">هر دو روش برابرند</string>
+<string name="plan_save">ذخیره استراتژی و بودجه</string>
+<string name="plan_saved">استراتژی ذخیره شد</string>
+<string name="plan_first">پرداخت پیشنهادی ماه اول شبیه‌سازی</string>
+<string name="plan_priority">اولویت پرداخت اضافه: %1$s</string>
+</resources>

@@ -1,0 +1,19 @@
+<resources>
+    <string name="smart_settings">Smart reminders</string>
+    <string name="smart_debt">Debt due</string>
+    <string name="smart_receivable">Receivable due</string>
+    <string name="smart_overdue">Overdue balance</string>
+    <string name="smart_80">Budget at 80%</string>
+    <string name="smart_100">Budget limit reached</string>
+    <string name="smart_pace">Budget spending pace</string>
+    <string name="smart_days">Days before due date</string>
+    <string name="smart_hour">Reminder time</string>
+    <string name="smart_due_msg">%1$s — due %2$s</string>
+    <string name="smart_budget_msg">Spent %1$s of %2$s</string>
+    <string name="smart_pace_msg">Current spending pace may exceed the monthly budget.</string>
+    <string name="smart_saved">Reminder settings saved</string>
+    <string name="smart_transaction">Transaction reminder</string>
+    <string name="smart_transaction_msg">No transactions recorded today.</string>
+    <string name="smart_monthly">Monthly budget reminder</string>
+    <string name="smart_monthly_msg">Remember to set your monthly budget.</string>
+</resources>

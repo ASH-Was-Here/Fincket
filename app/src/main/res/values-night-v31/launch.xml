@@ -1,0 +1,1 @@
+<resources><style name="Theme.Fincket.Launch" parent="Theme.Fincket"><item name="android:windowSplashScreenBackground">#101B1B</item><item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item><item name="android:windowSplashScreenIconBackgroundColor">#082C49</item></style></resources>

@@ -1,0 +1,12 @@
+<resources>
+<string name="backup_title">پشتیبان‌گیری و بازیابی</string>
+<string name="backup_info">پشتیبان محلی رمزگذاری‌شده. حداکثر داده ۳۲ مگابایت و تصاویر ۲۰ مگابایت. رمز را حفظ کنید.</string>
+<string name="backup_export">ایجاد پشتیبان</string>
+<string name="backup_restore">بازیابی پشتیبان</string>
+<string name="backup_replace">بازیابی جایگزین اطلاعات مالی و تنظیمات فعلی می‌شود. ابتدا پشتیبان بگیرید. ادامه؟</string>
+<string name="backup_password">رمز عبور (حداقل ۸ نویسه)</string>
+<string name="backup_working">در حال پردازش…</string>
+<string name="backup_done">عملیات انجام شد</string>
+<string name="backup_error">عملیات ناموفق بود یا تنظیمات کامل بازیابی نشد. فایل و رمز را بررسی کنید.</string>
+<string name="backup_min">پشتیبان‌گیری نیازمند اندروید ۸ یا جدیدتر است.</string>
+</resources>

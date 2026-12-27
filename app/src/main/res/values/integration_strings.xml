@@ -1,0 +1,5 @@
+<resources>
+<string name="smart_goal">Goal deadline reminder</string>
+<string name="receipt_convert_question">Convert detected rial amount to toman? Verify the amount and date before saving.</string>
+<string name="receipt_convert">Convert to toman</string>
+</resources>

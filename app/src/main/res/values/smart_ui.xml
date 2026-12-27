@@ -1,0 +1,3 @@
+<resources>
+    <color name="smart_text">@color/text_primary</color>
+</resources>

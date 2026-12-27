@@ -1,0 +1,70 @@
+<resources>
+    <style name="FincketPanelBase" parent="">
+        <item name="android:background">@drawable/finance_panel</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+    <style name="FincketPanel" parent="FincketPanelBase" />
+    <style name="FincketInset" parent="FincketPanel">
+        <item name="android:background">@drawable/glass_inset</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+    <style name="FincketAction" parent="Widget.Material3.Button">
+        <item name="cornerRadius">18dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="strokeColor">@color/glass_edge</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="elevation">2dp</item>
+    </style>
+    <style name="FincketSecondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="strokeColor">@color/glass_ctrl_rim</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="backgroundTint">@color/glass_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="rippleColor">@color/glass_ripple</item>
+    </style>
+    <style name="FincketDanger" parent="FincketSecondary">
+        <item name="android:textColor">@color/expense_color</item>
+        <item name="backgroundTint">@color/glass_faint</item>
+        <item name="strokeColor">@color/finance_outline</item>
+    </style>
+    <style name="FincketHeaderButton" parent="FincketSecondary">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="backgroundTint">#22FFFFFF</item>
+        <item name="strokeColor">#84FFFFFF</item>
+        <item name="rippleColor">#45FFFFFF</item>
+    </style>
+    <style name="FincketInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/glass_faint</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="hintTextColor">@color/glass_action</item>
+    </style>
+    <style name="FincketDialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/glass_action</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="rippleColor">@color/glass_ripple</item>
+    </style>
+    <style name="FincketDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/FincketDialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/FincketDialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/FincketDialogButton</item>
+        <item name="alertDialogStyle">@style/FincketAlert</item>
+        <item name="android:windowElevation">12dp</item>
+        <item name="colorSurface">@color/glass_dialog</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+    </style>
+    <style name="FincketAlert" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundTint">@color/glass_dialog</item>
+    </style>
+</resources>

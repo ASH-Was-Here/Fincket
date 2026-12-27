@@ -1,0 +1,9 @@
+<resources>
+<string name="installment_reminder">Installment reminder (confirmed date)</string>
+<string name="periodic_saving">Saving reminder</string>
+<string name="reminder_off">Off</string>
+<string name="reminder_daily">Daily</string>
+<string name="reminder_weekly">Weekly</string>
+<string name="reminder_monthly">Monthly</string>
+<string name="saving_remaining">%1$s — remaining target: %2$s</string>
+</resources>

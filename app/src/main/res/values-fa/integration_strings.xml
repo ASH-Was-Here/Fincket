@@ -1,0 +1,5 @@
+<resources>
+<string name="smart_goal">یادآوری مهلت هدف مالی</string>
+<string name="receipt_convert_question">مبلغ ریالی به تومان تبدیل شود؟ پیش از ثبت مبلغ و تاریخ را بررسی کنید.</string>
+<string name="receipt_convert">تبدیل به تومان</string>
+</resources>

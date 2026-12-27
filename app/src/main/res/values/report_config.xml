@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paste the public Google web app URL between the tags. The URL must end in /exec.
+         Leave empty for copy-only mode. No emails, passwords, OAuth tokens or API secrets. -->
+    <string name="report_endpoint" translatable="false"></string>
+</resources>

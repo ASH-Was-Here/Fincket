@@ -1,0 +1,5 @@
+<resources>
+    <style name="FincketPanel" parent="FincketPanelBase">
+        <item name="android:clipToOutline">true</item>
+    </style>
+</resources>

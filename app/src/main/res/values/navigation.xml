@@ -1,0 +1,31 @@
+<resources>
+    <string name="budget_write_failed">Could not save this change. Your previous budget is unchanged.</string>
+    <string name="budget_saved">Budget saved</string>
+    <string name="budget_deleted">Budget deleted</string>
+    <string name="budget_collision">This month shares dates with the %1$s budget for %2$s. Choose a different month or edit the existing budget.</string>
+    <string name="budget_conflict">Overlapping budgets</string>
+    <string name="budget_conflict_home">Two budgets cover today. Tap to resolve.</string>
+    <string name="budget_resolve">Both budgets are saved. Move one of the marked budgets to a free month or remove it. Totals and budget alerts are paused until this conflict is resolved.</string>
+    <string name="budget_marked">Overlaps another budget</string>
+    <string name="budget_score_skipped">Overlapping budgets. The score excludes the budget until you resolve the conflict.</string>
+    <string name="budget_open">Open monthly budget. %1$s</string>
+    <string name="open_navigation">Open menu</string>
+    <string name="report_title">Report a problem</string>
+    <string name="report_guide">What did you do, what did you expect, and what happened instead?</string>
+    <string name="report_description">Describe the problem</string>
+    <string name="report_privacy">After confirmation, the text and a random request ID go to Fincket support through the reporting service. Leave out passwords and personal financial details. No email login is needed.</string>
+    <string name="report_off">Online reporting is not set up yet. You can write and copy your report. Nothing has been sent.</string>
+    <string name="report_empty">Enter a description first.</string>
+    <string name="report_copy">Copy text</string>
+    <string name="report_copied">Text copied</string>
+    <string name="report_send">Send report</string>
+    <string name="report_confirm">Send this text to Fincket support?</string>
+    <string name="report_busy">Sending report…</string>
+    <string name="report_success">The mail service accepted your report.</string>
+    <string name="report_error">No confirmation received. Check the connection and retry with the same text on this page.</string>
+    <string name="report_limit">Too many attempts. Try again later.</string>
+    <string name="report_exit">Back</string>
+    <string name="report_ready">Subject · Fincket Report</string>
+    <string name="report_unavailable">Reporting is unavailable. You can copy the message and try again later.</string>
+    <string name="report_uncertain">Delivery is uncertain. To avoid duplicates, wait before trying again.</string>
+</resources>

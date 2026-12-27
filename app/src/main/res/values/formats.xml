@@ -1,0 +1,10 @@
+<resources>
+    <string name="signed_income" translatable="false">+%1$s</string>
+    <string name="signed_expense" translatable="false">-%1$s</string>
+    <string name="budget_period_label" translatable="false">%1$s · %2$s %3$s</string>
+    <string name="rate_status_error" translatable="false">%1$s\n%2$s</string>
+    <string name="receipt_summary_line" translatable="false">%1$s • %2$s • %3$s</string>
+    <string name="receipt_labeled_value" translatable="false">%1$s: %2$s</string>
+    <string name="receipt_detail_lines" translatable="false">%1$s: %2$s\n%3$s: %4$s\n%5$s: %6$s\n%7$s\n\n%8$s</string>
+    <string name="reminder_time_line" translatable="false">%1$s %2$s</string>
+</resources>

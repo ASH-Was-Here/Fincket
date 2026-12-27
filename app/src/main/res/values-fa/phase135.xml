@@ -1,0 +1,9 @@
+<resources>
+<string name="installment_reminder">یادآور قسط (تاریخ تأییدشده)</string>
+<string name="periodic_saving">یادآور پس‌انداز</string>
+<string name="reminder_off">غیرفعال</string>
+<string name="reminder_daily">روزانه</string>
+<string name="reminder_weekly">هفتگی</string>
+<string name="reminder_monthly">ماهانه</string>
+<string name="saving_remaining">%1$s — مانده هدف: %2$s</string>
+</resources>

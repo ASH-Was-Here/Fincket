@@ -1,0 +1,19 @@
+<resources>
+    <string name="smart_settings">یادآورهای هوشمند</string>
+    <string name="smart_debt">سررسید بدهی</string>
+    <string name="smart_receivable">سررسید طلب</string>
+    <string name="smart_overdue">مانده معوق</string>
+    <string name="smart_80">مصرف ۸۰ درصد بودجه</string>
+    <string name="smart_100">رسیدن به سقف بودجه</string>
+    <string name="smart_pace">سرعت مصرف بودجه</string>
+    <string name="smart_days">روز قبل از سررسید</string>
+    <string name="smart_hour">ساعت یادآوری</string>
+    <string name="smart_due_msg">%1$s — سررسید %2$s</string>
+    <string name="smart_budget_msg">مصرف %1$s از %2$s</string>
+    <string name="smart_pace_msg">با روند فعلی احتمال عبور از بودجه ماهانه وجود دارد.</string>
+    <string name="smart_saved">تنظیمات یادآوری ذخیره شد</string>
+    <string name="smart_transaction">یادآوری تراکنش</string>
+    <string name="smart_transaction_msg">امروز تراکنشی ثبت نشده است.</string>
+    <string name="smart_monthly">یادآوری بودجه ماهانه</string>
+    <string name="smart_monthly_msg">بودجه ماهانه خود را تنظیم کنید.</string>
+</resources>

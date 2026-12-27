@@ -1,0 +1,22 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Broad static highlights behind the panels, including on pre-Android 12. -->
+    <item><shape>
+        <gradient android:angle="270" android:startColor="@color/glass_top"
+            android:centerColor="@color/background_color" android:endColor="@color/glass_bottom"/>
+    </shape></item>
+    <item><shape>
+        <gradient android:type="radial" android:centerX="0.03" android:centerY="0.09"
+            android:gradientRadius="88%p" android:startColor="@color/glass_mint"
+            android:endColor="@android:color/transparent"/>
+    </shape></item>
+    <item><shape>
+        <gradient android:type="radial" android:centerX="1.0" android:centerY="0.48"
+            android:gradientRadius="90%p" android:startColor="@color/glass_blue"
+            android:endColor="@android:color/transparent"/>
+    </shape></item>
+    <item><shape>
+        <gradient android:type="radial" android:centerX="0.12" android:centerY="1.0"
+            android:gradientRadius="82%p" android:startColor="@color/glass_honey"
+            android:endColor="@android:color/transparent"/>
+    </shape></item>
+</layer-list>

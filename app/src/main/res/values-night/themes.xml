@@ -1,0 +1,25 @@
+<resources>
+    <style name="Base.Theme.Fincket" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/glass_action</item>
+        <item name="colorOnPrimary">@color/glass_action_ink</item>
+        <item name="colorSecondary">@color/glass_gold</item>
+        <item name="colorSurface">@color/card_background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainerHighest">@color/glass_track</item>
+        <item name="colorOutline">@color/glass_outline</item>
+        <item name="colorOutlineVariant">@color/finance_outline</item>
+        <item name="android:statusBarColor">@color/background_color</item>
+        <item name="android:navigationBarColor">@color/background_color</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorSurfaceVariant">@color/progress_background</item>
+        <item name="colorControlHighlight">@color/glass_ripple</item>
+        <item name="colorError">@color/expense_color</item>
+        <item name="android:windowBackground">@color/background_color</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="textInputStyle">@style/FincketInput</item>
+        <item name="materialAlertDialogTheme">@style/FincketDialogTheme</item>
+    </style>
+</resources>

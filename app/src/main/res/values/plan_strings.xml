@@ -1,0 +1,10 @@
+<resources>
+<string name="plan_compare">Compare both methods</string>
+<string name="plan_difference">Difference in interest: %1$s · Months: %2$d</string>
+<string name="plan_recommend">Suggested by simulated cost and duration: %1$s</string>
+<string name="plan_tie">Both methods are equivalent</string>
+<string name="plan_save">Save strategy and budget</string>
+<string name="plan_saved">Strategy saved</string>
+<string name="plan_first">Suggested payments for next simulated month</string>
+<string name="plan_priority">Extra payment priority: %1$s</string>
+</resources>

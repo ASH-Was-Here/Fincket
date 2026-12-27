@@ -1,0 +1,31 @@
+<resources>
+    <string name="budget_write_failed">تغییر ذخیره نشد. بودجه قبلی دست‌نخورده است.</string>
+    <string name="budget_saved">بودجه ذخیره شد</string>
+    <string name="budget_deleted">بودجه حذف شد</string>
+    <string name="budget_collision">این ماه با بودجهٔ %1$s دورهٔ %2$s روز مشترک دارد. ماه دیگری انتخاب کن یا بودجهٔ قبلی را ویرایش کن.</string>
+    <string name="budget_conflict">تداخل بودجه‌ها</string>
+    <string name="budget_conflict_home">امروز دو بودجه فعال است. برای رفع تداخل اینجا بزن.</string>
+    <string name="budget_resolve">هر دو بودجه حفظ شده‌اند. یکی از بودجه‌های علامت‌دار را به ماه آزاد منتقل یا حذف کن. تا رفع تداخل امروز، محاسبات و هشدارهای بودجه متوقف‌اند.</string>
+    <string name="budget_marked">با بودجهٔ دیگری تداخل دارد</string>
+    <string name="budget_score_skipped">به دلیل تداخل، بودجه تا رفع مشکل در امتیاز سلامت محاسبه نمی‌شود.</string>
+    <string name="budget_open">باز کردن بودجهٔ ماهانه. %1$s</string>
+    <string name="open_navigation">باز کردن منو</string>
+    <string name="report_title">گزارش مشکل</string>
+    <string name="report_guide">کدام بخش را باز کردی، چه انتظاری داشتی و چه اتفاقی افتاد؟</string>
+    <string name="report_description">مشکل را توضیح بده</string>
+    <string name="report_privacy">پس از تأیید، متن و یک شناسهٔ تصادفی درخواست به سرویس گزارش فینکت ارسال می‌شوند. رمز و جزئیات مالی شخصی ننویس. به ورود به ایمیل نیاز نداری.</string>
+    <string name="report_off">ارسال آنلاین هنوز راه‌اندازی نشده است. می‌توانی متن گزارش را بنویسی و کپی کنی. چیزی ارسال نشده است.</string>
+    <string name="report_empty">اول توضیح مشکل را بنویس.</string>
+    <string name="report_copy">کپی متن</string>
+    <string name="report_copied">متن کپی شد</string>
+    <string name="report_send">ارسال گزارش</string>
+    <string name="report_confirm">این متن برای پشتیبانی فینکت ارسال شود؟</string>
+    <string name="report_busy">در حال ارسال گزارش…</string>
+    <string name="report_success">سرویس ایمیل گزارش را پذیرفت.</string>
+    <string name="report_error">تأیید ارسال دریافت نشد. اینترنت را بررسی کن و در همین صفحه با همان متن دوباره تلاش کن.</string>
+    <string name="report_limit">تعداد درخواست‌ها زیاد است. کمی بعد دوباره تلاش کن.</string>
+    <string name="report_exit">بازگشت</string>
+    <string name="report_ready">موضوع ایمیل · Fincket Report</string>
+    <string name="report_unavailable">سرویس گزارش در دسترس نیست. می‌توانی متن را کپی کنی و بعداً دوباره امتحان کنی.</string>
+    <string name="report_uncertain">نتیجهٔ ارسال مشخص نیست. برای پیشگیری از گزارش تکراری، کمی صبر کن.</string>
+</resources>

@@ -1,0 +1,35 @@
+<resources>
+<string name="debt_title">بدهی و وام‌ها</string>
+<string name="debt_back">بازگشت</string>
+<string name="debt_add">افزودن بدهی یا وام</string>
+<string name="debt_payable">بدهی</string>
+<string name="debt_receivable">طلب</string>
+<string name="debt_loan">وام</string>
+<string name="debt_amounts">کل: %1$s\nپرداخت‌شده: %2$s\nباقی‌مانده: %3$s</string>
+<string name="debt_settled">تسویه‌شده</string>
+<string name="debt_overdue">معوق</string>
+<string name="debt_active">فعال</string>
+<string name="debt_installment_info">قسط: %1$s · تعداد: %2$d</string>
+<string name="debt_rate_info">نرخ سود سالانه: %1$.2f%% (اطلاعاتی)</string>
+<string name="debt_percent">%1$d%% تسویه‌شده</string>
+<string name="debt_pay">ثبت پرداخت یا دریافت</string>
+<string name="debt_history">سوابق پرداخت</string>
+<string name="debt_edit">ویرایش</string>
+<string name="debt_delete">حذف</string>
+<string name="debt_delete_confirm">بدهی و تمام سوابق پرداخت آن حذف شود؟</string>
+<string name="debt_summary">بدهی باقی‌مانده: %1$s\nمطالبات باقی‌مانده: %2$s</string>
+<string name="debt_empty">هنوز بدهی یا وامی ثبت نشده است</string>
+<string name="debt_date">تاریخ میلادی (YYYY-MM-DD)</string>
+<string name="debt_pick_date">انتخاب تاریخ</string>
+<string name="debt_name">عنوان</string>
+<string name="debt_party">شخص یا مؤسسه</string>
+<string name="debt_total">مبلغ کل توافق‌شده برای بازپرداخت</string>
+<string name="debt_installment">مبلغ قسط (اختیاری)</string>
+<string name="debt_count">تعداد اقساط (اختیاری)</string>
+<string name="debt_rate">نرخ سود سالانه، درصد (اختیاری)</string>
+<string name="debt_note">توضیحات</string>
+<string name="debt_payment_amount">مبلغ پرداخت</string>
+<string name="debt_payment_delete">این پرداخت حذف و مانده بدهی اصلاح شود؟</string>
+<string name="debt_empty_payments">هنوز پرداختی ثبت نشده است</string>
+<string name="debt_invalid">مقادیر نامعتبر یا عملیات ناموفق است. مبلغ، تاریخ و پرداخت‌های قبلی را بررسی کنید.</string>
+</resources>
