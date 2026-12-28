@@ -18,7 +18,7 @@ sqlite = { module = "androidx.sqlite:sqlite", version = "2.4.0" }
 tesseract4android = { module = "cz.adaptech.tesseract4android:tesseract4android", version = "4.8.0" }
 drawerlayout = { module = "androidx.drawerlayout:drawerlayout", version = "1.2.0" }
 cardview = { module = "androidx.cardview:cardview", version = "1.0.0" }
-recyclerview = { module = "androidx.recyclerview:recyclerview", version = "1.3.2" }
+recyclerview = { module = "androidx.recyclerview:recyclerview", version = "1.4.0" }
 mpandroidchart = { module = "com.github.PhilJay:MPAndroidChart", version = "v3.1.0" }
 roomruntime = { module = "androidx.room:room-runtime", version.ref = "room" }
 roomcompiler = { module = "androidx.room:room-compiler", version.ref = "room" }
